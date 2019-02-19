@@ -1,0 +1,1 @@
+When actions happen on site, that require an email to be send (ex. new team registers, action created etc), SynAthina Platform sends him/her an automated email, and depends on the ocation an e-mail to administrator too. Email Templates located in the main database, in the table called PREFIX\_emails. In the second column you can see the occasion.
